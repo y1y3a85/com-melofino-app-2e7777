@@ -5,8 +5,8 @@ import { deflateSync } from "node:zlib";
 import sharp from "sharp";
 
 const SIZE = 1024;
-const ICON_URL = "https://melofino.com/wp-content/plugins/peyvand-afarinan-music/assets/apple-touch-icon.png";
-const ACCENT = "#0b0e14";
+const ICON_URL = "https://base44.app/api/apps/6b1c4fff13279ed941a46bd5/files/mp/public/6b1c4fff13279ed941a46bd5/3bf6f5127c608261749d53c57c703a67_IMG_20261208_000918_381.png";
+const ACCENT = "#d4af35";
 const BACKGROUND = "#0b0f16";
 
 function toRgb(value, fallback) {
