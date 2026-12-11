@@ -1,0 +1,6 @@
+node_modules
+src-tauri/target
+src-tauri/gen
+src-tauri/icons/icon-source.*
+android-release.keystore
+.DS_Store
