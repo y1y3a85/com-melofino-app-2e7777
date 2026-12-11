@@ -90,7 +90,7 @@ jobs:
           name: ${{ matrix.artifact }}-portable
           path: |
             src-tauri/target/**/release/*.exe
-            src-tauri/target/**/release/com_melofino_app
+            src-tauri/target/**/release/Melofino
           if-no-files-found: warn
 
   android:
@@ -141,6 +141,7 @@ jobs:
         run: |
           node scripts/make-icons.mjs
           node scripts/make-splash.mjs
+          node scripts/android-label.mjs
 
       # One signing key for every build. Without a stored key each run would sign with a
       # brand-new one, and Android refuses to install a build signed with a different key
@@ -246,6 +247,7 @@ jobs:
         run: |
           node scripts/make-icons.mjs
           node scripts/make-splash.mjs
+          node scripts/ios-display-name.mjs
 
       # Always built: proves the project compiles without an Apple certificate.
       - name: Build simulator app
@@ -319,6 +321,7 @@ jobs:
           if [ -z "$(ls -A out)" ]; then echo "No install files were produced."; exit 0; fi
           TAG="build-${{ github.run_number }}"
           gh release create "$TAG" out/* \
+            --repo "${{ github.repository }}" \
             --title "Build #${{ github.run_number }}" \
             --notes "Install files for every platform. Direct links: https://github.com/${{ github.repository }}/releases/latest/download/<file name>" \
-            --latest || gh release upload "$TAG" out/* --clobber
+            --latest || gh release upload "$TAG" out/* --repo "${{ github.repository }}" --clobber

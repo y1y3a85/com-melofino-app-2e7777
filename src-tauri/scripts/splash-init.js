@@ -9,7 +9,7 @@
   var image = "__WEB2APP_SPLASH_IMAGE__";
   var color = "#0b0f16";
   var name = "ملوفینو پلتفرم موسیقی و ویدیو تجربه لذت بخش موسیقی";
-  var splashText = "ملوفینو | پلتفرم موسیقی و ویدیو تجربه لذت بخش موسیقی";
+  var splashText = "ملوفینو پلتفرم موسیقی و ویدیو تجربه لذت بخش موسیقی";
 
   function textColor(hex) {
     var value = String(hex).replace("#", "");

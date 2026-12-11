@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "ملوفینو پلتفرم موسیقی و ویدیو تجربه لذت بخش موسیقی",
+  "productName": "Melofino",
   "version": "1.0.0",
   "identifier": "com.melofino.app",
   "build": {
