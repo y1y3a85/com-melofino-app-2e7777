@@ -12,7 +12,10 @@
 | مک | `.dmg` | بسته `.app` |
 | لینوکس | `.deb`، `.rpm`، `.AppImage` | همان فایل‌ها |
 
-فایل‌های نصب در تب **Releases** و بقیه در **Actions → Artifacts** هستند.
+هر بیلد یک Release با نام `build-<شماره>` می‌سازد که فایل همه سیستم‌ها با نام ثابت داخل آن است.
+آدرس مستقیم هر فایل `https://github.com/<user>/<repo>/releases/latest/download/<file-name>` است:
+`app-release.apk`، `app-ios.ipa`، `app-windows.msi`، `app-macos.dmg`، `app-linux.deb`،
+`app-linux.AppImage`، `app-release.aab`. بقیه فایل‌ها در **Actions → Artifacts** هستند.
 
 ## شروع
 
