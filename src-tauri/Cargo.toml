@@ -1,7 +1,7 @@
 [package]
 name = "com_melofino_app"
 version = "1.0.0"
-description = "ملوفینو | پلتفرم موسیقی و ویدیو تجربه لذت بخش موسیقی"
+description = "ملوفینو پلتفرم موسیقی و ویدیو تجربه لذت بخش موسیقی"
 edition = "2021"
 
 [lib]
